@@ -1,0 +1,125 @@
+ @media (max-width: 1200px) {}
+
+ @media (max-width: 992px) {
+     .footer__wrapper {
+         gap: 20px;
+     }
+
+ }
+
+ @media (max-width: 769px) {
+     .hero__title {
+         font-size: 49px;
+     }
+
+     .header__nav {
+         display: none;
+     }
+
+     .about__flex {
+         flex-direction: column;
+     }
+
+     .about__info {
+         max-width: none;
+     }
+
+     .about__cards {
+         justify-content: center;
+         margin-top: 20px;
+         align-items: center;
+     }
+
+     .burging {
+         display: inline;
+     }
+
+     .newSletter {
+         flex-direction: column;
+         gap: 40px;
+     }
+
+     .services__cards {
+         max-width: 90vw;
+         display: flex;
+         flex-direction: column;
+         row-gap: 20px;
+
+     }
+
+     .footer__nav {
+         justify-content: space-around;
+         row-gap: 30px;
+
+     }
+.services__wrapper{
+    flex-direction:column ;
+    row-gap: 20px;
+}
+ }
+
+ @media (max-width: 620px) {
+     .about__cards {
+         display: flex;
+     }
+ }
+
+ @media (max-width: 500px) {
+     
+    .hero__title {
+         font-size: 28px;
+     }
+
+     .hero__subtitle {
+         font-weight: 400;
+         font-size: 14px;
+     }
+    .about__flex {
+        margin-top: 57px;
+     }
+     .about__cards{
+        margin-top: 35px;
+     }
+     .newSletter__form {
+         flex-direction: column;
+         gap: 40px;
+
+     }
+
+
+     .newSletter__input {
+         width: 100%;
+         max-width: 250px;
+
+     }
+
+     .newSletter__btn {
+         width: 100%;
+         max-width: 250px;
+     }
+
+     .about__cards {
+         flex-direction: column;
+         row-gap: 30px;
+     }
+
+     .services__content {
+         flex-direction: column;
+         row-gap: 30px;
+     }
+
+     .copyright {
+         line-height: 20px;
+         padding-top: 20px;
+     }
+     .services{
+        padding: 40px 0 40px ;
+     }
+     .get-in-touch{
+        padding-top:60px ;
+        
+    }
+    .about{
+        padding: 30px 0;
+    }
+ }
